@@ -1,0 +1,21 @@
+{
+  "config": {
+    "n_records": 50,
+    "n_models": 5,
+    "epochs": 3,
+    "seed": 42
+  },
+  "sizes": {
+    "train": 40,
+    "val": 10,
+    "test": 50
+  },
+  "ensemble": {
+    "val_accuracy": 0.2,
+    "test_accuracy": 0.3
+  },
+  "single": {
+    "val_accuracy": 0.2,
+    "test_accuracy": 0.28
+  }
+}
